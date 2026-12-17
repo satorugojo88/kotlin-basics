@@ -6,7 +6,7 @@ package com.turtleshellwebdesigns.basics
 class App {
     val greeting: String
         get() {
-            return "Hello from Kotlin!"
+            return "Hello from Kotlin + Gradle!"
         }
 }
 
